@@ -1,0 +1,15 @@
+{
+    "date": "11.12.2026",
+    "slots": [
+        {
+            "type": "Talveunistus IK",
+            "start": "11.12.2026 07:00",
+            "resource": "TJH hall 2"
+        },
+        {
+            "type": "Talveunistus IK",
+            "start": "11.12.2026 14:20",
+            "resource": "TJH hall 2"
+        }
+    ]
+}
