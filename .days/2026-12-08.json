@@ -3,6 +3,21 @@
     "slots": [
         {
             "type": "Ilu. vabajää",
+            "start": "08.12.2026 07:00",
+            "resource": "TJH hall 2"
+        },
+        {
+            "type": "Ilu. vabajää",
+            "start": "08.12.2026 08:00",
+            "resource": "TJH Peaareen"
+        },
+        {
+            "type": "Vabajää",
+            "start": "08.12.2026 10:00",
+            "resource": "TJH Peaareen"
+        },
+        {
+            "type": "Ilu. vabajää",
             "start": "08.12.2026 12:00",
             "resource": "TJH Peaareen"
         },
@@ -10,6 +25,21 @@
             "type": "Ilu. vabajää",
             "start": "08.12.2026 13:00",
             "resource": "TJH Peaareen"
+        },
+        {
+            "type": "Juna IK / Talveunistus IK",
+            "start": "08.12.2026 14:45",
+            "resource": "TJH hall 2"
+        },
+        {
+            "type": "Talveunistus IK",
+            "start": "08.12.2026 17:45",
+            "resource": "TJH hall 2"
+        },
+        {
+            "type": "Tallinna Iluuisutamiskool / Talveunistus IK",
+            "start": "08.12.2026 18:00",
+            "resource": "TJH Hall 1"
         }
     ]
 }
