@@ -1,0 +1,25 @@
+{
+    "date": "15.12.2026",
+    "slots": [
+        {
+            "type": "Vabajää",
+            "start": "15.12.2026 10:00",
+            "resource": "TJH Hall 1"
+        },
+        {
+            "type": "Vabajää",
+            "start": "15.12.2026 11:00",
+            "resource": "TJH Hall 1"
+        },
+        {
+            "type": "Juna / Talveunistus",
+            "start": "15.12.2026 14:45",
+            "resource": "TJH hall 2"
+        },
+        {
+            "type": "TIK / Talveunistus",
+            "start": "15.12.2026 18:00",
+            "resource": "TJH Hall 1"
+        }
+    ]
+}
