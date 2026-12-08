@@ -12,6 +12,11 @@
             "resource": "TJH Hall 1"
         },
         {
+            "type": "Vabajää",
+            "start": "17.12.2026 11:00",
+            "resource": "TJH hall 2"
+        },
+        {
             "type": "Ilu. vabajää",
             "start": "17.12.2026 12:20",
             "resource": "TJH Hall 1"
