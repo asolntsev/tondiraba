@@ -3,7 +3,17 @@
     "slots": [
         {
             "type": "Ilu. vabajää",
+            "start": "15.12.2026 07:00",
+            "resource": "TJH Hall 1"
+        },
+        {
+            "type": "Ilu. vabajää",
             "start": "15.12.2026 08:10",
+            "resource": "TJH hall 2"
+        },
+        {
+            "type": "Vabajää",
+            "start": "15.12.2026 09:00",
             "resource": "TJH hall 2"
         },
         {
