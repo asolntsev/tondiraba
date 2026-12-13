@@ -18,6 +18,11 @@
         },
         {
             "type": "Vabajää",
+            "start": "17.12.2026 10:00",
+            "resource": "TJH hall 2"
+        },
+        {
+            "type": "Vabajää",
             "start": "17.12.2026 11:00",
             "resource": "TJH hall 2"
         },
