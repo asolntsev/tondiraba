@@ -1,0 +1,20 @@
+{
+    "date": "22.12.2026",
+    "slots": [
+        {
+            "type": "Juna / Talveunistus",
+            "start": "22.12.2026 14:45",
+            "resource": "TJH hall 2"
+        },
+        {
+            "type": "Talveunistus IK",
+            "start": "22.12.2026 17:45",
+            "resource": "TJH hall 2"
+        },
+        {
+            "type": "Tallinna Iluuisutamiskool / Talveunistus",
+            "start": "22.12.2026 18:00",
+            "resource": "TJH Hall 1"
+        }
+    ]
+}
