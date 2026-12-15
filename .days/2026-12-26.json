@@ -3,18 +3,8 @@
     "slots": [
         {
             "type": "Vabajää",
-            "start": "26.12.2026 15:35",
-            "resource": "TJH Peaareen"
-        },
-        {
-            "type": "Vabajää",
             "start": "26.12.2026 17:20",
             "resource": "TJH hall 2"
-        },
-        {
-            "type": "Vabajää",
-            "start": "26.12.2026 19:05",
-            "resource": "TJH Peaareen"
         }
     ]
 }
