@@ -2,6 +2,11 @@
     "date": "23.12.2026",
     "slots": [
         {
+            "type": "Vabajää",
+            "start": "23.12.2026 07:45",
+            "resource": "TJH hall 2"
+        },
+        {
             "type": "Talveunistus IK",
             "start": "23.12.2026 19:55",
             "resource": "TJH Hall 1"
