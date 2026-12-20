@@ -1,0 +1,30 @@
+{
+    "date": "30.12.2026",
+    "slots": [
+        {
+            "type": "Talveunistus IK",
+            "start": "30.12.2026 07:00",
+            "resource": "TJH hall 2"
+        },
+        {
+            "type": "Ilu. vabajää",
+            "start": "30.12.2026 08:10",
+            "resource": "TJH hall 2"
+        },
+        {
+            "type": "Ilu. vabajää",
+            "start": "30.12.2026 12:00",
+            "resource": "TJH Peaareen"
+        },
+        {
+            "type": "Talveunistus IK",
+            "start": "30.12.2026 15:10",
+            "resource": "TJH Peaareen"
+        },
+        {
+            "type": "Talveunistus IK/ Tallinna Iluuisutamiskool",
+            "start": "30.12.2026 16:10",
+            "resource": "TJH Peaareen"
+        }
+    ]
+}
