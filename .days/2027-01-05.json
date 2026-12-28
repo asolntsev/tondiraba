@@ -1,0 +1,35 @@
+{
+    "date": "05.01.2027",
+    "slots": [
+        {
+            "type": "Ilu. vabajää",
+            "start": "05.01.2027 08:00",
+            "resource": "TJH Peaareen"
+        },
+        {
+            "type": "Vabajää",
+            "start": "05.01.2027 10:00",
+            "resource": "TJH Peaareen"
+        },
+        {
+            "type": "Ilu. vabajää",
+            "start": "05.01.2027 13:00",
+            "resource": "TJH Peaareen"
+        },
+        {
+            "type": "Juna IK / Talveunistus IK",
+            "start": "05.01.2027 14:45",
+            "resource": "TJH hall 2"
+        },
+        {
+            "type": "Talveunistus IK",
+            "start": "05.01.2027 17:45",
+            "resource": "TJH hall 2"
+        },
+        {
+            "type": "Tallinna Iluuisutamiskool / Talveunistus IK",
+            "start": "05.01.2027 18:00",
+            "resource": "TJH Hall 1"
+        }
+    ]
+}

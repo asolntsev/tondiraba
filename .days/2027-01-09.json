@@ -1,0 +1,30 @@
+{
+    "date": "09.01.2027",
+    "slots": [
+        {
+            "type": "Vabajää",
+            "start": "09.01.2027 13:35",
+            "resource": "TJH Peaareen"
+        },
+        {
+            "type": "Juna IK / Talveunistus IK",
+            "start": "09.01.2027 14:35",
+            "resource": "TJH Peaareen"
+        },
+        {
+            "type": "Talveunistus IK",
+            "start": "09.01.2027 15:35",
+            "resource": "TJH Peaareen"
+        },
+        {
+            "type": "Talveunistus IK",
+            "start": "09.01.2027 16:20",
+            "resource": "TJH hall 2"
+        },
+        {
+            "type": "Talveunistus IK",
+            "start": "09.01.2027 17:20",
+            "resource": "TJH hall 2"
+        }
+    ]
+}
