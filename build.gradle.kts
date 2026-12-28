@@ -13,7 +13,7 @@ repositories {
 
 dependencies {
     testImplementation(kotlin("test"))
-    implementation("com.codeborne:selenide:7.19.3")
+    implementation("com.codeborne:selenide:7.19.4")
     implementation("com.microsoft.playwright:playwright:1.66.1")
     implementation("org.jsoup:jsoup:1.24.1")
     implementation(libs.kotlinx.serialization.json)
