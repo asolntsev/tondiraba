@@ -2,6 +2,11 @@
     "date": "05.01.2027",
     "slots": [
         {
+            "type": "Vabajää",
+            "start": "05.01.2027 07:00",
+            "resource": "TJH Hall 1"
+        },
+        {
             "type": "Ilu. vabajää",
             "start": "05.01.2027 08:00",
             "resource": "TJH Peaareen"
